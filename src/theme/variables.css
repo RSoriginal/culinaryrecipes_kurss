@@ -1,0 +1,14 @@
+:root {
+  --ion-color-primary: #d95d39;
+  --ion-color-primary-rgb: 217, 93, 57;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #bf5232;
+  --ion-color-primary-tint: #dd6d4d;
+
+  --ion-background-color: #f7f8fa;
+  --ion-toolbar-background: #ffffff;
+  --ion-tab-bar-background: #ffffff;
+  --ion-text-color: #1f2933;
+  --ion-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}

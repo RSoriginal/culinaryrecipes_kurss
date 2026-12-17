@@ -1,0 +1,8 @@
+{
+  "appId": "com.example.culinaryrecipes",
+  "appName": "Culinary Recipes bruh app",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
