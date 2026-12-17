@@ -16,13 +16,17 @@ Capacitor 9.2.0 (@capacitor/android), плагіни @capacitor/preferences 9.0.
 Node.js 24 LTS, NPM 11.
 
 ## Встановлення та запуск у браузері
+```bash
 npm install
-npm run dev
 
+npm run dev
+ ```
 ## Збірка для Android
+```bash
 npm run build
 npx cap sync android
 npx cap open android
+```
 
 ## Структура проєкту
 index.html, package.json, package-lock.json, capacitor.config.json,
